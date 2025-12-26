@@ -1,0 +1,7 @@
+{
+  "name": "Anjo-X",
+  "description": "Anjo-X: Advanced AI Core simulated on a Virtual Quantum Layer. Powered by SMB-Q protocols for petabit-speed data orchestration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
